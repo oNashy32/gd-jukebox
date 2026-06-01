@@ -1,0 +1,21 @@
+{
+  "manifest": 1,
+  "name": "Calum Custom Index",
+  "id": "calum-custom-index",
+  "description": "Custom Jukebox songs",
+  "lastUpdate": 1780000000,
+  "links": {},
+  "features": {},
+  "nongs": {
+    "hosted": {},
+    "youtube": {
+      "hot-dog-led-zeppelin": {
+        "name": "Hot Dog (1993 Remaster)",
+        "artist": "Led Zeppelin",
+        "startOffset": 0,
+        "ytID": "QOLTwt-bqoU",
+        "songs": [1532538]
+      }
+    }
+  }
+}
